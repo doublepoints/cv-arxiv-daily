@@ -1,5 +1,5 @@
-## <a id=top></a>Updated on 2026.12.07
-## Updated on 2026.12.07
+## <a id=top></a>Updated on 2026.12.08
+## Updated on 2026.12.08
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
