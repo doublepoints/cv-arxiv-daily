@@ -230,6 +230,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions**|Aaron Olender et.al.|[2612.13496](http://arxiv.org/abs/2612.13496)|null|
+|**2026-12-08**|**CLORB: Augmenting ORB with Self-Generated Global Context**|Masaki Satoh et.al.|[2612.12536](http://arxiv.org/abs/2612.12536)|null|
 |**2026-12-07**|**Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection**|Haojin He et.al.|[2612.05684](http://arxiv.org/abs/2612.05684)|null|
 |**2026-12-02**|**MicroGlue: Local Feature Matching and Translation Estimation for Stitching Materials Micrographs**|Zhiming Wu et.al.|[2612.03910](http://arxiv.org/abs/2612.03910)|null|
 |**2026-12-01**|**Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images**|Jonathan Sterckx et.al.|[2612.01372](http://arxiv.org/abs/2612.01372)|null|
@@ -278,18 +280,18 @@ layout: default
 |**2026-09-02**|**GeoStore: Finding Small Storefronts in Large Scenes -- A Fine-Grained POI Localization Benchmark with Global-to-Local Asymmetric Matching**|Lu Han et.al.|[2609.02012](http://arxiv.org/abs/2609.02012)|null|
 |**2026-09-04**|**XDG: Accelerated Visual Disambiguation**|Gonglin Chen et.al.|[2608.29733](http://arxiv.org/abs/2608.29733)|null|
 |**2026-08-27**|**SSMB: Self-Supervised Local Feature Detection under Motion Blur**|Zhenjun Zhao et.al.|[2608.27181](http://arxiv.org/abs/2608.27181)|null|
-|**2026-08-24**|**Misanthrope: A Privacy-Preserving Keypoint Detector**|Francesco Vultaggio et.al.|[2608.23012](http://arxiv.org/abs/2608.23012)|null|
-|**2026-08-23**|**CausalCache: Conditional High-Fidelity Restoration for Long-Horizon GUI Agents**|Jiaxuan Luo et.al.|[2608.22577](http://arxiv.org/abs/2608.22577)|null|
 
 ## <a id=nerf>NeRF</a>
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Toward Accurate and Generalized Multi-View 3D Object Removal with Diffusion**|Xihao Guo et.al.|[2612.12569](http://arxiv.org/abs/2612.12569)|null|
+|**2026-12-08**|**DCGS: Diffusion-Prior-Guided Controllable Style Transfer for 3D Gaussian Splatting**|Boyu He et.al.|[2612.12538](http://arxiv.org/abs/2612.12538)|null|
 |**2026-12-07**|**DMVA-GS: Depth-guided Generalizable 3D Gaussian Splatting with Multi-scale Voxel Attention Fusion**|Shu Chen et.al.|[2612.10864](http://arxiv.org/abs/2612.10864)|null|
 |**2026-12-07**|**IntrinsicGrid: Fast Material-Aware 3D Intrinsic Decomposition and Editing on Sparse Voxel Grids**|Zihang Zhang et.al.|[2612.10270](http://arxiv.org/abs/2612.10270)|null|
 |**2026-12-06**|**3D Consistency Tokens: Explicit Geometric Anchors for Feedforward 3D Gaussian Splatting**|Seungtae Nam et.al.|[2612.09874](http://arxiv.org/abs/2612.09874)|null|
 |**2026-12-05**|**OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling**|Jason Toskov et.al.|[2612.09231](http://arxiv.org/abs/2612.09231)|null|
-|**2026-12-05**|**PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting**|Ke Luo et.al.|[2612.08790](http://arxiv.org/abs/2612.08790)|null|
+|**2026-12-08**|**PhotoKoopman-ODE: Photometrically Calibrated Dual-Scale 3D Gaussian World Models for Causal Future Forecasting**|Ke Luo et.al.|[2612.08790](http://arxiv.org/abs/2612.08790)|null|
 |**2026-12-04**|**ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction**|Jaehyeok Kim et.al.|[2612.07983](http://arxiv.org/abs/2612.07983)|null|
 |**2026-12-04**|**SDFer: A Feed Forward Signed Distance Function Model**|Vikram Anantha et.al.|[2612.07916](http://arxiv.org/abs/2612.07916)|null|
 |**2026-12-03**|**HeSIV: Heterogeneous System Identification from Videos**|Zhewen Zheng et.al.|[2612.06279](http://arxiv.org/abs/2612.06279)|null|
@@ -333,13 +335,19 @@ layout: default
 |**2026-10-21**|**DriftNeRF: Cross-Ray Density Drifting for Sparse-View Neural Radiance Fields**|Juntang Wang et.al.|[2610.29106](http://arxiv.org/abs/2610.29106)|null|
 |**2026-10-20**|**Geometry Regularization for Vanilla NeRF via Self-Supervised Cross-Ray Consistency**|Zongji Wang et.al.|[2610.27776](http://arxiv.org/abs/2610.27776)|null|
 |**2026-10-19**|**NeRF-Inspired Neural Fields for 3D Super-resolution of Reacting-Flows**|Dakshaka Vishwajith Amarathunga et.al.|[2610.27284](http://arxiv.org/abs/2610.27284)|null|
-|**2026-10-16**|**EGGHead: Efficient Generalizable Gaussian Heads from a Single Image**|Pilseo Park et.al.|[2610.26898](http://arxiv.org/abs/2610.26898)|null|
-|**2026-10-19**|**RxGS: Relightable Gaussian Stylization via BRDF Decomposition**|Wanrong Hong et.al.|[2610.25681](http://arxiv.org/abs/2610.25681)|null|
 
 ## <a id=gnn,gcn>GNN,GCN</a>
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Atmospheric graph for wind power forecasting**|Abdourahman Khaireh-Walieh et.al.|[2612.13395](http://arxiv.org/abs/2612.13395)|null|
+|**2026-12-08**|**Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules**|Maarten R. Dobbelaere et.al.|[2612.13310](http://arxiv.org/abs/2612.13310)|null|
+|**2026-12-08**|**Learning Which Mistakes Matter: Topology- and Repair-Aware Neural Large Neighborhood Search for Mixed-Integer Programming**|Bojun Du et.al.|[2612.13129](http://arxiv.org/abs/2612.13129)|null|
+|**2026-12-08**|**Advances in Low-Energy Particle Track Reconstruction with Interaction Graph Neural Networks at the PANDA Experiment**|Nikolai in der Wiesche et.al.|[2612.12836](http://arxiv.org/abs/2612.12836)|null|
+|**2026-12-08**|**Gannet: Accelerating Full-Batch GCN Training on Multi-SLR FPGAs**|Kevin Jude Concessao et.al.|[2612.12701](http://arxiv.org/abs/2612.12701)|null|
+|**2026-12-08**|**Laplacian Moment Features for Graph Neural Networks with Applications to Telecommunications Fraud Detection**|Satoshi Kanno et.al.|[2612.12686](http://arxiv.org/abs/2612.12686)|null|
+|**2026-12-07**|**VSGL: Efficient Graph Regression and Classification via Dual-Branch Hyperdimensional Encoding**|Hamed Poursiami et.al.|[2612.12207](http://arxiv.org/abs/2612.12207)|null|
+|**2026-12-07**|**GNN-GVAE pipeline for DNA-gyrase inhibitor antibiotic discovery: a case study on ChEMBL data**|Mohamed Maharoof et.al.|[2612.12201](http://arxiv.org/abs/2612.12201)|null|
 |**2026-12-07**|**BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack**|Md Nabi Newaz Khan et.al.|[2612.11681](http://arxiv.org/abs/2612.11681)|null|
 |**2026-12-07**|**Certified Training Removes Low-Weight Failures of Neural Quantum Error Correction Decoders**|Kazi Mahathir Rahman et.al.|[2612.11630](http://arxiv.org/abs/2612.11630)|null|
 |**2026-12-07**|**Graph-Based Deep Learning for Compressive Behavior of 3D-Printed Concrete Columns across Layers**|Haoyou Zhang et.al.|[2612.11428](http://arxiv.org/abs/2612.11428)|null|
@@ -382,21 +390,17 @@ layout: default
 |**2026-11-30**|**Cayley-Reparameterized Graph Convolutional Networks for Active Learning**|Hichem Sahbi et.al.|[2611.41744](http://arxiv.org/abs/2611.41744)|null|
 |**2026-11-30**|**Local learnable coarsening of unstructured grids**|Alexander Ryabov et.al.|[2611.41646](http://arxiv.org/abs/2611.41646)|null|
 |**2026-11-30**|**Should They Shoot?**|Remi Verronneau et.al.|[2611.41124](http://arxiv.org/abs/2611.41124)|null|
-|**2026-11-30**|**An Enhanced Adaptive Graph Neural Network (AGNN) for Hardware Trojan Identification**|Banalata Bhunia et.al.|[2611.40534](http://arxiv.org/abs/2611.40534)|null|
-|**2026-11-30**|**X-Box: Hierarchical Cross-Embodiment Boxing for Humanoid Robots**|Kaige Liu et.al.|[2611.40488](http://arxiv.org/abs/2611.40488)|null|
-|**2026-11-29**|**Generative Model-Based Parameterization and Geometry-Aware Surrogate Model for Fracture Network Inversion**|Weiquan Ouyang et.al.|[2611.40168](http://arxiv.org/abs/2611.40168)|null|
-|**2026-11-29**|**WallpaperNet: A General Blueprint for Wallpaper-Group-Equivariant Graph Neural Networks**|Rostislav Fedorov et.al.|[2611.39891](http://arxiv.org/abs/2611.39891)|null|
-|**2026-11-29**|**What Does Graph Self-Supervision Add to Node Classification?**|Simone Copetti et.al.|[2611.39861](http://arxiv.org/abs/2611.39861)|null|
-|**2026-11-29**|**Linking information entropy to atomistic thermodynamics by dynamically coarse-graining graph latent representations**|Mengyi Chen et.al.|[2611.39626](http://arxiv.org/abs/2611.39626)|null|
-|**2026-11-27**|**Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching**|Jonas Teufel et.al.|[2611.37801](http://arxiv.org/abs/2611.37801)|null|
-|**2026-11-27**|**Uncovering the Electronic and Structural Origins of Oxygen-Vacancy Formation Energies through Data-Driven Learning**|Zhenhao Zhou et.al.|[2611.37684](http://arxiv.org/abs/2611.37684)|null|
 
 ## <a id=event-camera>Event-Camera</a>
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**EventPilot: Event Cameras for Dynamic Driving Reasoning and Planning**|Dongyue Lu et.al.|[2612.13599](http://arxiv.org/abs/2612.13599)|null|
+|**2026-12-08**|**Legato-GS: Per-Event Supervision for Dynamic Gaussian Reconstruction**|Christopher Thirgood et.al.|[2612.13322](http://arxiv.org/abs/2612.13322)|null|
+|**2026-12-08**|**Detection of Moving Objects via an Event-based Camera and a Fast Steering Mirror**|Chathushka Ranasinghe et.al.|[2612.13074](http://arxiv.org/abs/2612.13074)|null|
+|**2026-12-08**|**LeDet: Low-Latency Event-Wise Detection of Small Objects**|Feiyu Ji et.al.|[2612.12418](http://arxiv.org/abs/2612.12418)|null|
 |**2026-12-07**|**EvECam: Joint Frame Synthesis and Exposure Fusion with Events and Video Diffusion**|Kevin Tandi et.al.|[2612.10375](http://arxiv.org/abs/2612.10375)|null|
-|**2026-12-06**|**DEWM: Disentangling Physical Dynamics from Sensor Thresholds in Event-Based World Models for Robotic Manipulation**|Ke Luo et.al.|[2612.09639](http://arxiv.org/abs/2612.09639)|null|
+|**2026-12-08**|**DEWM: Disentangling Physical Dynamics from Sensor Thresholds in Event-Based World Models for Robotic Manipulation**|Ke Luo et.al.|[2612.09639](http://arxiv.org/abs/2612.09639)|null|
 |**2026-12-04**|**A frame-event multimodal sensor-fusion approach for low-latency detection and tracking**|Eric Yeu-Jer Lee et.al.|[2612.08334](http://arxiv.org/abs/2612.08334)|null|
 |**2026-12-01**|**SwiftEvGS: Efficient Event-Based Pose-Free Gaussian Splatting**|Xin Dong et.al.|[2612.08153](http://arxiv.org/abs/2612.08153)|null|
 |**2026-12-04**|**EventGS-SLAM: Event-Guided RGB-D Gaussian Splatting SLAM under Motion Blur and Low Illumination**|Tianchen Deng et.al.|[2612.06921](http://arxiv.org/abs/2612.06921)|null|
@@ -441,15 +445,18 @@ layout: default
 |**2026-11-13**|**In Situ Monitoring and Predictive Modeling of Harmful Algal Blooms with Autonomous Surface Vehicles**|Nenyi Kweku Nkensen Dadson et.al.|[2611.18501](http://arxiv.org/abs/2611.18501)|null|
 |**2026-11-11**|**How Far Can Frozen Vision-Language Models Go on Event Data? A Training-Free Study on EventBench**|Md Kamrujjaman Mobin et.al.|[2611.15756](http://arxiv.org/abs/2611.15756)|null|
 |**2026-11-10**|**Information-Theoretic Threshold Design for Sparse Event Encoding in Learning Systems**|Pratishtha Shukla et.al.|[2611.14249](http://arxiv.org/abs/2611.14249)|null|
-|**2026-11-10**|**When Reconstruction Helps Event-Camera Person Triggers**|Yifan Shuai et.al.|[2611.13488](http://arxiv.org/abs/2611.13488)|null|
-|**2026-11-06**|**Direct Regression and Geometric Recovery for Event-based Spacecraft Pose Estimation**|Pruthvi Nandan Janga et.al.|[2611.09717](http://arxiv.org/abs/2611.09717)|null|
-|**2026-11-05**|**eSharp: Diffusion-based Sharp Monocular Metric Event-to-Depth Estimation**|Qiushi Dai et.al.|[2611.08731](http://arxiv.org/abs/2611.08731)|null|
-|**2026-11-05**|**VisionSIM: Beyond Idealized Sensors - A Multi-Modal Simulator for Robot Perception**|Sacha Jungerman et.al.|[2611.08368](http://arxiv.org/abs/2611.08368)|null|
 
 ## <a id=snns>SNNs</a>
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Bayesian Positionwise Testing for Partial Rankings: Landslide or Photo Finish at the Ballon d'Or?**|Guanyu Hu et.al.|[2612.13615](http://arxiv.org/abs/2612.13615)|null|
+|**2026-12-08**|**Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients**|Lennart P. L. Landsmeer et.al.|[2612.13289](http://arxiv.org/abs/2612.13289)|null|
+|**2026-12-08**|**From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks**|Xingshuo Wen et.al.|[2612.13175](http://arxiv.org/abs/2612.13175)|null|
+|**2026-12-08**|**KDBoost: Probabilistic Boosting with Domain Kernels for Interpretable Scientific Prediction**|Jonas Verhellen et.al.|[2612.12893](http://arxiv.org/abs/2612.12893)|null|
+|**2026-12-08**|**Adaptive K-Nearest-Neighbor Multiple Imputation with Bayesian Relevance Learning**|Haoyang Yi et.al.|[2612.12588](http://arxiv.org/abs/2612.12588)|null|
+|**2026-12-08**|**Unified Neural Population Tokenization for Generalizable Decoding Across Recording Conditions**|Ningling Ge et.al.|[2612.12440](http://arxiv.org/abs/2612.12440)|null|
+|**2026-12-07**|**Content Clipping: Stabilizing Language-Model Training at the Data Source**|Darsh J Shah et.al.|[2612.12169](http://arxiv.org/abs/2612.12169)|null|
 |**2026-12-07**|**Frustrated neurons: Biophysical realization of incompatible timing**|Bennett Lamb et.al.|[2612.11490](http://arxiv.org/abs/2612.11490)|null|
 |**2026-12-07**|**Stimulus-conditioned Flow Matching Captures Shared Variability in Population Spike Trains**|Federico D'Agostino et.al.|[2612.10418](http://arxiv.org/abs/2612.10418)|null|
 |**2026-12-07**|**A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference**|Liangzhao Chen et.al.|[2612.10360](http://arxiv.org/abs/2612.10360)|null|
@@ -493,18 +500,13 @@ layout: default
 |**2026-12-01**|**Spike-SFT: Selective Parameter Enhancement and Fusion for Efficient Spiking Neural Networks**|Xiubo Liang et.al.|[2612.01617](http://arxiv.org/abs/2612.01617)|null|
 |**2026-12-01**|**Generalized PCA and its consistency**|Jianwei Hu et.al.|[2612.01603](http://arxiv.org/abs/2612.01603)|null|
 |**2026-12-01**|**CurbDrive: Curbing Residual Perturbation via Late-Stage Bounded Reliability Fusion for Safe End-to-End Driving**|Linxuan Fang et.al.|[2612.01597](http://arxiv.org/abs/2612.01597)|null|
-|**2026-12-01**|**A Time Series is Worth 24 Features: Reading Time Series Shapes with Sparse Autoencoders**|Ilya Kuleshov et.al.|[2612.01593](http://arxiv.org/abs/2612.01593)|null|
-|**2026-12-01**|**Spectral Control for LatentMoE**|Danyal Ahmed et.al.|[2612.01316](http://arxiv.org/abs/2612.01316)|null|
-|**2026-12-01**|**TriSpark: A Sparse Ternary Spiking Transformer with Event-Driven Acceleration on Edge FPGAs**|Jun Yang et.al.|[2612.01314](http://arxiv.org/abs/2612.01314)|null|
-|**2026-11-30**|**A Partial Correlation Spike-and-Slab Estimator for Sparse Gaussian Graphical Models**|Bautista Arenaza et.al.|[2611.41577](http://arxiv.org/abs/2611.41577)|null|
-|**2026-11-30**|**What must be built in? Small spiking networks learning $4\times4$ Sudoku across levels of skill encapsulation**|Shuyao Gao et.al.|[2611.41343](http://arxiv.org/abs/2611.41343)|null|
-|**2026-11-30**|**SNN-STEM: Towards High-Performance Aerial Object Detection with Frequency-Enhanced Spiking Neural Networks**|Yuxuan Hou et.al.|[2611.41219](http://arxiv.org/abs/2611.41219)|null|
-|**2026-11-30**|**Local credit assignment through short-term synaptic states in spiking networks**|Mauricio A. Diaz et.al.|[2611.41080](http://arxiv.org/abs/2611.41080)|null|
 
 ## <a id=neuronss>neuronss</a>
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients**|Lennart P. L. Landsmeer et.al.|[2612.13289](http://arxiv.org/abs/2612.13289)|null|
+|**2026-12-05**|**Universal Information-Geometric Signatures of Approaching Bifurcations**|Jiawen Chang et.al.|[2612.12602](http://arxiv.org/abs/2612.12602)|null|
 |**2026-11-30**|**Chaos in active particle memristive neurons**|Ying Quan et.al.|[2611.40509](http://arxiv.org/abs/2611.40509)|null|
 |**2026-11-12**|**Structure-Preserving Leaky Integrate-and-Fire Dynamics on Arbitrary Time Scales**|Billur Kaymakçalan et.al.|[2611.17219](http://arxiv.org/abs/2611.17219)|null|
 |**2026-11-10**|**Recurrent Modular Structure in Spiking Neural Network Reinforcement Learning**|Vikram Ramavarapu et.al.|[2611.14262](http://arxiv.org/abs/2611.14262)|null|
@@ -553,6 +555,4 @@ layout: default
 |**2026-05-14**|**Advancing Direct Training for Spiking Neural Networks with Circulate-Firing Neurons and Learnable Gradients**|Feifan Zhou et.al.|[2605.27412](http://arxiv.org/abs/2605.27412)|null|
 |**2026-05-16**|**A Mathematical Characterization of Neural Activation Induced by Temporal Interference Stimulation**|Esteban Paduro et.al.|[2605.16761](http://arxiv.org/abs/2605.16761)|null|
 |**2026-05-12**|**Multi-Timescale Conductance Spiking Networks: A Sparse, Gradient-Trainable Framework with Rich Firing Dynamics for Enhanced Temporal Processing**|Alex Fulleda-Garcia et.al.|[2605.11835](http://arxiv.org/abs/2605.11835)|null|
-|**2026-06-02**|**Energy-Efficient Implementation of Spiking Recurrent Cells on FPGA**|Pascal Harmeling et.al.|[2605.10679](http://arxiv.org/abs/2605.10679)|null|
-|**2026-05-05**|**Cusped singularities organize mixed-mode oscillations in mutually inhibitory slow-fast systems**|Morten Gram Pedersen et.al.|[2605.03606](http://arxiv.org/abs/2605.03606)|null|
 
