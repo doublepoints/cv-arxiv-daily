@@ -75,7 +75,7 @@ layout: default
 |**2026-11-23**|**Depth Completion as In-Context Tabular Regression**|Chimata Anudeep et.al.|[2611.38013](http://arxiv.org/abs/2611.38013)|null|
 |**2026-12-07**|**MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References**|Michael Baumgartner et.al.|[2611.34932](http://arxiv.org/abs/2611.34932)|null|
 |**2026-11-25**|**Revisiting Monocular In-Hand Object Scanning: Dataset, Pose Estimation, and Surface Reconstruction**|Di Wu et.al.|[2611.33824](http://arxiv.org/abs/2611.33824)|null|
-|**2026-11-24**|**ST-SfM: Spatio-Temporal Structure-from-Motion for Initialising 4D Gaussian Splatting**| Harshit et.al.|[2611.32231](http://arxiv.org/abs/2611.32231)|null|
+|**2026-11-24**|**ST-SfM: Spatio-Temporal Structure-from-Motion for Initialising 4D Gaussian Splatting**|Harshit et.al.|[2611.32231](http://arxiv.org/abs/2611.32231)|null|
 |**2026-11-23**|**InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion**|Simon Weber et.al.|[2611.31516](http://arxiv.org/abs/2611.31516)|null|
 |**2026-11-26**|**Observability limits of nonrigidity screening in structure from motion**|Íñigo Cirauqui-Viloria et.al.|[2611.30769](http://arxiv.org/abs/2611.30769)|null|
 |**2026-11-19**|**SGAR: Feed-Forward 3D Reconstruction via Sparse Geometry-Guided Attention**|Aoxiang Fan et.al.|[2611.26493](http://arxiv.org/abs/2611.26493)|null|
@@ -358,7 +358,7 @@ layout: default
 |**2026-12-09**|**Graph Neural Networks versus Gated Recurrent Units Only for approximate bayesian MU-MIMO detectors**|Arthur Michon et.al.|[2612.14718](http://arxiv.org/abs/2612.14718)|null|
 |**2026-12-09**|**Network Composition of Local Neural Operators for Predicting Power System Dynamics Across Topologies**|Zongqi Hu et.al.|[2612.14347](http://arxiv.org/abs/2612.14347)|null|
 |**2026-12-08**|**A Text-Attentive GCN for Scholarly Paper Recommendation on the AMiner Citation Network**|Naman Chawla et.al.|[2612.13931](http://arxiv.org/abs/2612.13931)|null|
-|**2026-12-08**|**Search for low-mass resonances decaying into a quark-antiquark pair produced with an initial-state radiation photon in proton-proton collisions at $\sqrt{s}$ = 13 TeV**| CMS Collaboration et.al.|[2612.13898](http://arxiv.org/abs/2612.13898)|null|
+|**2026-12-08**|**Search for low-mass resonances decaying into a quark-antiquark pair produced with an initial-state radiation photon in proton-proton collisions at $\sqrt{s}$ = 13 TeV**|CMS Collaboration et.al.|[2612.13898](http://arxiv.org/abs/2612.13898)|null|
 |**2026-12-08**|**Atmospheric graph for wind power forecasting**|Abdourahman Khaireh-Walieh et.al.|[2612.13395](http://arxiv.org/abs/2612.13395)|null|
 |**2026-12-08**|**Chemical Knowledge Distilled from Language Models Improves Environmental Biodegradability Prediction of Small Molecules**|Maarten R. Dobbelaere et.al.|[2612.13310](http://arxiv.org/abs/2612.13310)|null|
 |**2026-12-08**|**Learning Which Mistakes Matter: Topology- and Repair-Aware Neural Large Neighborhood Search for Mixed-Integer Programming**|Bojun Du et.al.|[2612.13129](http://arxiv.org/abs/2612.13129)|null|
